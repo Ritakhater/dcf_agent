@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output (regenerated each run)
+outputs/pdfs/
+outputs/manifest.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Old files
+downloads/
